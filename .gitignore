@@ -1,0 +1,5 @@
+.vercel
+.freebuff
+*.log
+.DS_Store
+Thumbs.db
